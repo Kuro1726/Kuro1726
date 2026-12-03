@@ -93,6 +93,12 @@ Hi, I'm **Phạm Anh Tú**, a Software Engineering student at **FPT University H
 - Built levels with **Unity Tilemap/Grid** and **TilemapCollider2D**, using reusable prefabs for hazards, checkpoints, and obstacles.
 - Contributed to **Double Jump, Teleportation, and Gravity Inversion** in C# and tuned ability parameters and level difficulty through playtesting.
 
+<p align="center">
+  <a href="https://vinhnq52.itch.io/finask">
+    <img src="https://img.itch.zone/aW1hZ2UvNDI2NjIxNy8yNTQ0Mjc2Ny5wbmc=/794x1000/YAJ5pJ.png" alt="Finask gameplay showing a platforming section with spikes and a saw hazard" width="600" />
+  </a>
+</p>
+
 #### 🛠 [j-surviv-SDK](https://github.com/fu-js/j-surviv-SDK) | [Demo Video](https://www.youtube.com/watch?v=Fr8sUA8ilgM)
 *SDK Developer | CodeFest 2025 | April–July 2025*
 - Built a lightweight Java bot SDK with **Socket.IO, MessagePack, and Gson** for real-time communication, syncing game state through map snapshots and incremental events.

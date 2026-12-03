@@ -105,7 +105,9 @@ Hi, I'm **Phạm Anh Tú**, a Software Engineering student at **FPT University H
 ### 📊 GitHub Stats & Coding Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kuro1726&theme=react-dark&area=true" alt="Kuro1726's Contribution Graph" width="98%" />
+  <a href="https://github.com/Kuro1726#contribution-activity">
+    <img src="https://ghchart.rshah.org/39d353/Kuro1726" alt="Kuro1726's GitHub contribution calendar" width="98%" />
+  </a>
 </p>
 
 ---

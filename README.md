@@ -1,8 +1,8 @@
-# 🎮 Unity Developer
+<h1 align="center">🎮 Fresher Unity Developer</h1>
 
 <p align="center">
   <!-- Status Badge -->
-  <img src="https://img.shields.io/badge/Status-Seeking_Unity_Developer_Intern-brightgreen?style=flat-square&logo=unity" alt="Status" />
+  <img src="https://img.shields.io/badge/Status-Open_to_Full--time_Roles-brightgreen?style=flat-square&logo=unity" alt="Open to Full-time Roles" />
   <!-- Profile Views -->
   <img src="https://komarev.com/ghpvc/?username=Kuro1726&label=Profile+Views&color=0e75b6&style=flat-square" alt="Profile Views" />
   <!-- Achievement Badges từ CV -->
@@ -28,11 +28,12 @@
 
 ## 👋 About Me
 
-Hi, I'm **Phạm Anh Tú**, a Software Engineering student at **FPT University**, specializing in Game Development.
+Hi, I'm **Phạm Anh Tú**, a Software Engineering student at **FPT University Hanoi** specializing in Game Development, with expected graduation in **2028**. I work with **Unity and C#** on gameplay systems and mobile LiveOps, using automated tests and AI-assisted development tools.
 
 ### 🚀 Highlights & Achievements
 - 🏆 **2nd Place** - Global Game Jam Vietnam 2026 (Digital Games)
 - 🎓 **100% Tuition Scholarship** - FPT University (GPA 3.5 / 4.0)
+- 🎖️ **Excellent Student** - FPT University (Summer 2025)
 - 👑 **President** - JS Club Gen 13 (Japanese Software Engineers Club)
 - 🌐 **Languages & Certs:** IELTS 6.5 | Basic Japanese | English Proficient  
 
@@ -43,10 +44,34 @@ Hi, I'm **Phạm Anh Tú**, a Software Engineering student at **FPT University**
 | Category | Technologies & Tools |
 | :--- | :--- |
 | **Languages** | ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
-| **Game Engine & Systems** | ![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white) ![Physics2D](https://img.shields.io/badge/Physics2D-00599C?style=for-the-badge) ![DOTween](https://img.shields.io/badge/DOTween-FF4081?style=for-the-badge) ![ScriptableObjects](https://img.shields.io/badge/Scriptable_Objects-000000?style=for-the-badge&logo=unity&logoColor=white) |
+| **Game Engine & Systems** | ![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white) ![Physics2D](https://img.shields.io/badge/Physics2D-00599C?style=for-the-badge) ![DOTween](https://img.shields.io/badge/DOTween-FF4081?style=for-the-badge) ![ScriptableObjects](https://img.shields.io/badge/Scriptable_Objects-000000?style=for-the-badge&logo=unity&logoColor=white) ![UGUI](https://img.shields.io/badge/UGUI-353B47?style=for-the-badge) ![UniTask](https://img.shields.io/badge/UniTask-00599C?style=for-the-badge) ![Addressables](https://img.shields.io/badge/Addressables-353B47?style=for-the-badge) ![New Input System](https://img.shields.io/badge/New_Input_System-00599C?style=for-the-badge) |
+| **Firebase** | ![Firestore](https://img.shields.io/badge/Firestore-A64700?style=for-the-badge) ![Remote Config](https://img.shields.io/badge/Remote_Config-A64700?style=for-the-badge) ![Storage](https://img.shields.io/badge/Storage-A64700?style=for-the-badge) |
 | **Testing & Quality** | ![NUnit](https://img.shields.io/badge/NUnit-25B728?style=for-the-badge&logo=nunit&logoColor=white) ![Unity Test Framework](https://img.shields.io/badge/Unity_Test_Framework-000000?style=for-the-badge&logo=unity&logoColor=white) |
-| **Design Patterns** | ![Object Pooling](https://img.shields.io/badge/Object_Pooling-4B0082?style=for-the-badge) ![FSM](https://img.shields.io/badge/FSM_(State_Machine)-2E8B57?style=for-the-badge) ![Observer Pattern](https://img.shields.io/badge/Observer_Pattern-4682B4?style=for-the-badge) |
-| **Tools & IDEs** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Rider](https://img.shields.io/badge/JetBrains_Rider-000000?style=for-the-badge&logo=jetbrains&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) |
+| **Architecture & Patterns** | ![Object Pooling](https://img.shields.io/badge/Object_Pooling-4B0082?style=for-the-badge) ![FSM](https://img.shields.io/badge/FSM_(State_Machine)-2E8B57?style=for-the-badge) ![Observer Pattern](https://img.shields.io/badge/Observer_Pattern-4682B4?style=for-the-badge) ![PubSub](https://img.shields.io/badge/PubSub-4682B4?style=for-the-badge) |
+| **Tools & IDEs** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Rider](https://img.shields.io/badge/JetBrains_Rider-000000?style=for-the-badge&logo=jetbrains&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-A83C14?style=for-the-badge&logo=gitlab&logoColor=white) |
+| **AI-Assisted Development** | ![Claude Code](https://img.shields.io/badge/Claude_Code-9C442C?style=for-the-badge) ![Cursor](https://img.shields.io/badge/Cursor-181717?style=for-the-badge) ![Codex](https://img.shields.io/badge/Codex-276855?style=for-the-badge) ![Antigravity](https://img.shields.io/badge/Antigravity-345CB0?style=for-the-badge) |
+
+---
+
+### 💼 Experience
+
+#### Bald Eagle | Unity Developer Intern
+
+*MagiLotl: Idle Wizard Tycoon · Commercial mobile game · July–October 2026*
+
+[App Store](https://apps.apple.com/vn/app/magilotl-idle-wizard-tycoon/id6781992767) · [Google Play](https://play.google.com/store/apps/details?id=com.unimob.idle.axolotl) · [Full feature demo](Images/MagiLotl-CardCollection.mp4) (2:03)
+
+- Developed the **Card Collection LiveOps** event, implementing weighted draws, rarity guarantees, single- and 10-pack opening logic, duplicate compensation, Wild Card redemption, and completion rewards.
+- Created **ScriptableObject** configs through the existing **Google Sheets → CSV** pipeline and integrated progression, season resets, and unclaimed rewards into local and **Firestore** saves.
+- Built **UGUI** screens with **ZBase UI Screen Navigator** and **PubSub**, including localized text and progress notifications.
+- Delivered seasonal art with **Addressables** and **Firebase Storage**, and scheduled events with **Firebase Remote Config**.
+- Used **Claude Code** to explore the existing Unity codebase and support development, debugging, and refactoring. Collaborated with designers and artists in Google Sheets and Figma using Gitflow on GitLab.
+
+**Spooky Tales: First Fright** preview showing the collection overview and card set progress.
+
+<p align="center">
+  <a href="Images/MagiLotl-CardCollection.mp4"><img src="Images/MagiLotl-CardCollection.gif" alt="Spooky Tales: First Fright preview showing the collection overview and card set progress" width="480" /></a>
+</p>
 
 ---
 
@@ -55,28 +80,25 @@ Hi, I'm **Phạm Anh Tú**, a Software Engineering student at **FPT University**
 #### 🎮 [Pixel Flow Clone](https://github.com/Kuro1726/PixelFlowClone) | [Playable Build](https://kuro1726.itch.io/pixel-flow-clone)
 *2D Hyper-casual Puzzle Game | Personal Project (June 2026 – July 2026)*
 - Implemented conveyor movement using **ScriptableObjects** and waypoint tracking with perpendicular **Physics2D raycasts**.
+- Implemented collector capacity limits, waiting and return queues, manual redispatch, and win and queue-full loss conditions.
 - Optimized runtime instantiation using prewarmed level-aware **Object Pools** for collectors, blocks, audio, and VFX.
 - Built **EditMode/PlayMode unit tests** and 100-cycle object-pool stress scenarios using **NUnit**.
+- Used **Cursor** to support gameplay development, debugging, refactoring, and test generation.
 <p align="center">
   <img src="Images/PixelFlowClone.gif" alt="Gameplay Demo" width="488" height="858"/>
 </p>
 
 #### 🥇 [Finask](https://github.com/hvu2005/GameJam2026) | [Playable Build](https://s.jsclub.dev/gamejam2026)
-*2D Puzzle Platformer | Global Game Jam 2026 (2nd Place Winner)*
-- Built modular prefab-based levels using **Unity Tilemap/Grid** with level-loading pipelines backboned by ScriptableObjects.
-- Developed mechanic abilities including **Double Jump, Teleportation,** and **Gravity Inversion**.
-
-#### 🚀 [LuaLander Clone](https://github.com/Kuro1726/LuaLander) | [Playable Build](https://kuro1726.itch.io/lua-lander-clone)
-*2D Physics-based Lunar Landing Game | Personal Project (May 2026 – June 2026)*
-- Used **C# Events** and an enum-based **FSM** to decouple gameplay, UI, audio, and VFX systems.
-- Validated landing physics using **Rigidbody2D** impact velocity and orientation alignment (`Vector2.Dot`).
-<p align="center">
-  <img src="Images/ezgif-1e12c058e6a500fd.gif" alt="Gameplay Demo" width="600"/>
-</p>
+*2D Puzzle Platformer | Global Game Jam Vietnam 2026 (2nd Place, Digital Games) | 7-person team, 36-hour jam*
+- Built levels with **Unity Tilemap/Grid** and **TilemapCollider2D**, using reusable prefabs for hazards, checkpoints, and obstacles.
+- Contributed to **Double Jump, Teleportation, and Gravity Inversion** in C# and tuned ability parameters and level difficulty through playtesting.
 
 #### 🛠 [j-surviv-SDK](https://github.com/fu-js/j-surviv-SDK) | [Demo Video](https://www.youtube.com/watch?v=Fr8sUA8ilgM)
-*Java Bot SDK for Algorithmic Gaming Platform | CodeFest 2025*
-- Built a lightweight Java SDK using **Socket.IO, MessagePack, and Gson** for real-time bot communication and state sync.
+*SDK Developer | CodeFest 2025 | April–July 2025*
+- Built a lightweight Java bot SDK with **Socket.IO, MessagePack, and Gson** for real-time communication, syncing game state through map snapshots and incremental events.
+- Collaborated in a **20-developer team** alongside the Unity client and server teams.
+
+[CodeFest coverage](https://byvn.net/G1Jq) · [More coverage](https://byvn.net/9xd4)
 
 ---
 
@@ -89,4 +111,4 @@ Hi, I'm **Phạm Anh Tú**, a Software Engineering student at **FPT University**
 ---
 
 ### 🤝 Leadership & Community
-- **JS Club President (Gen 13):** Led technical workshops and members in C#, Web, and Game Dev.
+- **JS Club member** · April 2025–present. As **Gen 13 President**, led a team organizing technical workshops and mentored junior members in C#, web development, AI, and game development.

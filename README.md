@@ -28,7 +28,7 @@
 
 ## 👋 About Me
 
-Hi, I'm **Phạm Anh Tú**, a Software Engineering student at **FPT University Hanoi** specializing in Game Development, with expected graduation in **2028**. I work with **Unity and C#** on gameplay systems and mobile LiveOps, using automated tests and AI-assisted development tools.
+Hi, I'm **Phạm Anh Tú**, a Software Engineering student at **FPT University Hanoi** specializing in Game Development, with expected graduation in **2027**. I work with **Unity and C#** on gameplay systems and mobile LiveOps, using automated tests and AI-assisted development tools.
 
 ### 🚀 Highlights & Achievements
 - 🏆 **2nd Place** - Global Game Jam Vietnam 2026 (Digital Games)

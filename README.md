@@ -59,7 +59,7 @@ Hi, I'm **Phạm Anh Tú**, a Software Engineering student at **FPT University H
 
 *MagiLotl: Idle Wizard Tycoon · Commercial mobile game · July–October 2026*
 
-[App Store](https://apps.apple.com/vn/app/magilotl-idle-wizard-tycoon/id6781992767) · [Google Play](https://play.google.com/store/apps/details?id=com.unimob.idle.axolotl) · [Full feature demo](Images/MagiLotl-CardCollection.mp4) (2:03)
+[App Store](https://apps.apple.com/us/app/magilotl-idle-wizard-tycoon/id6781992767) · [Google Play](https://play.google.com/store/apps/details?id=com.unimob.idle.axolotl) · [Full feature demo](Images/MagiLotl-CardCollection.mp4) (2:03)
 
 - Developed the **Card Collection LiveOps** event, implementing weighted draws, rarity guarantees, single- and 10-pack opening logic, duplicate compensation, Wild Card redemption, and completion rewards.
 - Created **ScriptableObject** configs through the existing **Google Sheets → CSV** pipeline and integrated progression, season resets, and unclaimed rewards into local and **Firestore** saves.
@@ -104,7 +104,7 @@ Hi, I'm **Phạm Anh Tú**, a Software Engineering student at **FPT University H
 - Built a lightweight Java bot SDK with **Socket.IO, MessagePack, and Gson** for real-time communication, syncing game state through map snapshots and incremental events.
 - Collaborated in a **20-developer team** alongside the Unity client and server teams.
 
-[CodeFest coverage](https://byvn.net/G1Jq) · [More coverage](https://byvn.net/9xd4)
+[CodeFest coverage](https://dantri.com.vn/giao-duc/gan-200-sinh-vien-tranh-tai-lap-trinh-tai-cuoc-thi-codefest-2025-20250717222227832.htm) · [More coverage](https://byvn.net/9xd4)
 
 ---
 

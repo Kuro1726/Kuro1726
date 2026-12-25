@@ -67,7 +67,7 @@ Software Engineering student at **FPT University Hanoi**, graduating December 20
 ### More
 
 - **CodeFest 2025 SDK** · Java bot SDK using Socket.IO and MessagePack, in a 20-developer team. [Code](https://github.com/fu-js/j-surviv-SDK) · [Video](https://www.youtube.com/watch?v=Fr8sUA8iIgM) · [Dân trí](https://dantri.com.vn/giao-duc/gan-200-sinh-vien-tranh-tai-lap-trinh-tai-cuoc-thi-codefest-2025-20250717222227832.htm) · [VTV](https://vtv.vn/gan-200-sinh-vien-tranh-tai-lap-trinh-tai-cuoc-thi-codefest-2025-100250719141918163.htm)
-- **Ma Sói Tụ Tập** · Browser Werewolf party game for 3–15 players. I set the rules, playtested, and directed; Claude Code wrote most of the code. [Play](https://ma-soi-tu-tap.anhtupham17-work.workers.dev) · [Code](https://github.com/Kuro1726/ma-soi-tu-tap)
+- **Wolf Hour** · Browser Werewolf party game for 3–15 players. I set the rules, playtested, and directed; Claude Code wrote most of the code. [Play](https://wolf-hour.anhtupham17-work.workers.dev) · [Code](https://github.com/Kuro1726/wolf-hour)
 
 ## Tech
 

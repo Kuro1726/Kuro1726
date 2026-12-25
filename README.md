@@ -99,7 +99,7 @@ Hi, I'm **Phạm Anh Tú**, a Software Engineering student at **FPT University H
   </a>
 </p>
 
-#### 🛠 [j-surviv-SDK](https://github.com/fu-js/j-surviv-SDK) | [Demo Video](https://www.youtube.com/watch?v=Fr8sUA8ilgM)
+#### 🛠 [j-surviv-SDK](https://github.com/fu-js/j-surviv-SDK) | [Demo Video](https://www.youtube.com/watch?v=Fr8sUA8iIgM)
 *SDK Developer | CodeFest 2025 | April–July 2025*
 - Built a lightweight Java bot SDK with **Socket.IO, MessagePack, and Gson** for real-time communication, syncing game state through map snapshots and incremental events.
 - Collaborated in a **20-developer team** alongside the Unity client and server teams.

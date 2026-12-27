@@ -1,7 +1,7 @@
 <h1 align="center">Phạm Anh Tú</h1>
 
 <p align="center">
-  <b>Fresher Unity Developer</b> · Hanoi, Vietnam<br/>
+  <b>Fresher Unity Game Developer</b> · Hanoi, Vietnam<br/>
   Shipped a LiveOps feature in a mobile game with 100K+ downloads · 2nd Place, Global Game Jam Vietnam 2026
 </p>
 

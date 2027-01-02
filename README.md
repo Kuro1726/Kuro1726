@@ -36,6 +36,20 @@ Software Engineering student at **FPT University Hanoi**, graduating December 20
 
 ## Projects
 
+### Sand Tilt
+
+3D sand puzzle for Android · Personal project · December 2026 – January 2027<br/>
+**[Watch the trailer](https://github.com/Kuro1726/sand-tilt/releases/download/v1.0/sand-tilt-trailer.mp4)** · [Download APK](https://github.com/Kuro1726/sand-tilt/releases/download/v1.0/SandTilt-1.0.apk) · [Code](https://github.com/Kuro1726/sand-tilt)
+
+- Send buckets onto a conveyor to collect matching sand from a collapsing picture, which comes back to life on a win.
+- **4,800 sand grains** simulated in plain **C#**, kept separate from Unity so bots can play the same rules and measure difficulty.
+- Layered **game feel**: squash and stretch, hit-stop, camera kicks, slow motion, sound, and haptics.
+- I set the design goals, playtested, and directed changes; Claude Code wrote most of the code.
+
+<p align="center">
+  <a href="https://github.com/Kuro1726/sand-tilt"><img src="https://raw.githubusercontent.com/Kuro1726/sand-tilt/main/Docs/unity/trailer.gif" alt="Sand Tilt gameplay: buckets collecting sand from a picture" width="480" /></a>
+</p>
+
 ### Pixel Flow Clone
 
 2D puzzle game · Personal project · June–July 2026<br/>
